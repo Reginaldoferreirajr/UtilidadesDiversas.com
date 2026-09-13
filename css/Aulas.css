@@ -1,0 +1,40 @@
+#conteudo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem;
+  margin: 2rem auto;
+  max-width: 950px;
+  font-family: "Inter", sans-serif;
+  color: #001f35;
+}
+main {
+  height: auto;
+}
+
+#tituloAula {
+  font-size: 2.2rem;
+  margin-bottom: 2rem;
+  text-align: center;
+  color: #001f35;
+}
+
+#textoAula {
+  background-color: #f9f9f9;
+  border: 2px solid #085b97;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  width: 100%;
+  font-size: 1rem;
+  line-height: 1.6;
+  text-align: justify;
+}
+
+.tituloTopico {
+  display: block;
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  color: #001f35;
+}

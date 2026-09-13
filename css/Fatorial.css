@@ -1,0 +1,187 @@
+#divisaUm {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-around;
+}
+#divisaUm h2 {
+  font-size: 38px;
+  margin: 0 40px 0 40px;
+}
+#divisaUm input {
+  width: 50%;
+  height: 10%;
+  border-radius: 16px;
+  background-color: #fff;
+  border: 2px solid #085b97;
+  color: #001f35;
+  padding: 2rem;
+  font-size: 3.5rem;
+  font-weight: 700;
+  font-family: "Inter", sans-serif;
+  text-align: center;
+  margin: 0 5px;
+}
+
+input::placeholder {
+  color: #888;
+  font-style: italic;
+  opacity: 0.7;
+  font-size: 14px;
+}
+
+/* Para navegadores que não suportam ::placeholder */
+input:-ms-input-placeholder {
+  color: #888;
+}
+input::-ms-input-placeholder {
+  color: #888;
+}
+
+/* Oculta as setas em navegadores baseados em WebKit (Chrome, Safari) */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Oculta as setas em Firefox */
+input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+.number-input {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn {
+  background-color: #fff; /* Cor do botão */
+  color: #001f35; /* Cor do texto */
+  border: 2px solid #085b97;
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  font-size: 25px;
+  transition: all 0.2s;
+}
+.btn:hover {
+  background-color: rgba(58, 110, 188, 0.721);
+  color: #fff;
+}
+#envio {
+  width: 40%;
+  height: 7%;
+  font-size: 1.5rem;
+  background-color: #fff;
+  border: 2px solid #085b97;
+  color: #001f35;
+  border-radius: 16px;
+  transition: all 0.2s;
+  margin-bottom: 1rem;
+}
+#envio:hover {
+  background-color: rgba(58, 110, 188, 0.721);
+  color: #fff;
+}
+#divisaDois {
+  font-size: 2.5rem;
+  color: #001f35;
+  width: 49%;
+  margin-left: 0.5%;
+  height: 35%;
+  font-weight: 600;
+  visibility: hidden;
+  word-wrap: break-word;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-align: center;
+  overflow: hidden;
+}
+
+/* ====================== RESPONSIVO ====================== */
+
+/* Para telas menores que 1024px */
+@media (max-width: 1024px) {
+  #divisaUm h2 {
+    font-size: 32px;
+    margin: 0 20px;
+  }
+
+  #divisaUm input {
+    width: 60%;
+    padding: 1.5rem;
+    font-size: 3rem;
+  }
+
+  #envio {
+    width: 50%;
+    font-size: 1.3rem;
+  }
+
+  #divisaDois {
+    width: 60%;
+    font-size: 2.2rem;
+  }
+}
+
+/* Para telas menores que 768px */
+@media (max-width: 768px) {
+  #divisaUm h2 {
+    font-size: 28px;
+    margin: 0 10px;
+  }
+
+  #divisaUm input {
+    width: 70%;
+    padding: 1rem;
+    font-size: 2.5rem;
+  }
+
+  .btn {
+    width: 35px;
+    height: 35px;
+    font-size: 22px;
+  }
+
+  #envio {
+    width: 60%;
+    font-size: 1.2rem;
+  }
+
+  #divisaDois {
+    width: 70%;
+    font-size: 2rem;
+  }
+}
+
+/* Para telas menores que 480px (celulares) */
+@media (max-width: 480px) {
+  #divisaUm h2 {
+    font-size: 24px;
+  }
+
+  #divisaUm input {
+    width: 90%;
+    padding: 0.8rem;
+    font-size: 2rem;
+  }
+
+  .btn {
+    width: 30px;
+    height: 30px;
+    font-size: 18px;
+  }
+
+  #envio {
+    width: 80%;
+    font-size: 1rem;
+  }
+
+  #divisaDois {
+    width: 90%;
+    font-size: 1.8rem;
+  }
+}

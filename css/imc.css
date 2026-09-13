@@ -1,0 +1,256 @@
+#divisaUm {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-around;
+}
+#divisaUm h2 {
+  font-size: 30px;
+  margin: 0 20px 0 20px;
+}
+#divisaUm input {
+  width: 50%;
+  height: 2%;
+  border-radius: 16px;
+  background-color: #fff;
+  border: 2px solid #085b97;
+  color: #001f35;
+  padding: 2rem;
+  font-size: 3.5rem;
+  font-weight: 700;
+  font-family: "Inter", sans-serif;
+  text-align: center;
+  margin: 0 5px;
+}
+
+input::placeholder {
+  color: #888;
+  font-style: italic;
+  opacity: 0.7;
+  font-size: 14px;
+}
+
+/* Para navegadores que não suportam ::placeholder */
+input:-ms-input-placeholder {
+  color: #888;
+}
+input::-ms-input-placeholder {
+  color: #888;
+}
+
+/* Oculta as setas em navegadores baseados em WebKit (Chrome, Safari) */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Oculta as setas em Firefox */
+input[type="number"] {
+  -moz-appearance: textfield;
+}
+#envio {
+  width: 40%;
+  height: 7%;
+  font-size: 1.5rem;
+  background-color: #fff;
+  border: 2px solid #085b97;
+  color: #001f35;
+  border-radius: 16px;
+  transition: all 0.2s;
+  margin-bottom: 1rem;
+}
+#envio:hover {
+  background-color: rgba(58, 110, 188, 0.721);
+  color: #fff;
+}
+#divisaDois {
+  font-size: 27px;
+  color: #001f35;
+  width: 50%;
+  height: 90%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-around;
+  font-weight: 600;
+}
+#divisaDois h2 {
+  font-size: 35px;
+}
+th {
+  width: 50%;
+  font-size: 35px;
+  text-decoration: underline;
+}
+table {
+  width: 100%;
+  height: 80%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin-right: 60px;
+}
+td {
+  text-align: center;
+  width: 49%;
+}
+tr {
+  margin-bottom: 4%;
+  display: flex;
+  justify-content: space-between;
+}
+#resultadosImc {
+  height: 70%;
+  text-align: center;
+  display: none;
+  flex-direction: column;
+  justify-content: space-around;
+}
+#resultadosImc p {
+  font-size: 1.1rem;
+}
+#resultadoImc {
+  font-size: 3.5rem;
+}
+#classificacaoImc {
+  font-size: 2.5rem;
+}
+
+
+/* ====================== RESPONSIVO ====================== */
+
+/* Para telas menores que 1024px */
+@media (max-width: 1024px) {
+  #divisaUm h2 {
+    font-size: 26px;
+    margin: 0 15px;
+  }
+
+  #divisaUm input {
+    width: 60%;
+    padding: 1.5rem;
+    font-size: 3rem;
+  }
+
+  #envio {
+    width: 50%;
+    font-size: 1.3rem;
+  }
+
+  #divisaDois {
+    width: 60%;
+    font-size: 24px;
+  }
+
+  #divisaDois h2 {
+    font-size: 30px;
+  }
+
+  th {
+    font-size: 28px;
+  }
+
+  td {
+    font-size: 16px;
+  }
+
+  #resultadoImc {
+    font-size: 3rem;
+  }
+
+  #classificacaoImc {
+    font-size: 2rem;
+  }
+}
+
+/* Para telas menores que 768px */
+@media (max-width: 768px) {
+  #divisaUm h2 {
+    font-size: 22px;
+    margin: 0 10px;
+  }
+
+  #divisaUm input {
+    width: 70%;
+    padding: 1rem;
+    font-size: 2.5rem;
+  }
+
+  #envio {
+    width: 60%;
+    font-size: 1.2rem;
+  }
+
+  #divisaDois {
+    width: 70%;
+    font-size: 22px;
+  }
+
+  #divisaDois h2 {
+    font-size: 28px;
+  }
+
+  th {
+    font-size: 24px;
+  }
+
+  td {
+    font-size: 14px;
+  }
+
+  #resultadoImc {
+    font-size: 2.5rem;
+  }
+
+  #classificacaoImc {
+    font-size: 1.8rem;
+  }
+
+  table {
+    margin-right: 0;
+  }
+}
+
+/* Para telas menores que 480px (celulares) */
+@media (max-width: 480px) {
+  #divisaUm h2 {
+    font-size: 20px;
+  }
+
+  #divisaUm input {
+    width: 90%;
+    padding: 0.8rem;
+    font-size: 2rem;
+  }
+
+  #envio {
+    width: 80%;
+    font-size: 1rem;
+  }
+
+  #divisaDois {
+    width: 90%;
+    font-size: 20px;
+  }
+
+  #divisaDois h2 {
+    font-size: 25px;
+  }
+
+  th {
+    font-size: 20px;
+  }
+
+  td {
+    font-size: 12px;
+  }
+
+  #resultadoImc {
+    font-size: 2rem;
+  }
+
+  #classificacaoImc {
+    font-size: 1.5rem;
+  }
+}

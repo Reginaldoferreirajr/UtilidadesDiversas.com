@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Utilidades Diversas.com - Conversao_moedas</title>
+    <script
+      src="../script/Conversao_moedas.js"
+      type="text/javascript"
+      defer
+    ></script>
+    <link rel="stylesheet" href="../css/Style.css" type="text/css" />
+    <link rel="stylesheet" href="../css/Conversao_moedas.css" type="text/css" />
+  </head>
+  <body>
+    <header>
+      <div id="logo-a">
+        <h1>Utilidades Diversas.com</h1>
+      </div>
+      <nav class="nav-link">
+        <ul>
+          <li><a href="../index.html">Tabuada</a></li>
+          <li><a href="../Paginas/Imc.html">IMC</a></li>
+          <li><a href="../Paginas/Fatorial.html">Fatorial</a></li>
+          <li>
+            <a href="../Paginas/Conversao_moedas.html">Conversão de moedas</a>
+          </li>
+          <li><a href="../Paginas/Area_perimetro.html">Área e perímetro</a></li>
+          <li><a href="../Paginas/Aulas.html">Aulas</a></li>
+
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="conteudo">
+        <section id="divisaUm">
+          <h1>Conversão de moedas</h1>
+          <h2>Selecione a conversão desejada:</h2>
+          <select id="operacao">
+            <option value="dolar_real">Dólar → Real</option>
+            <option value="real_dolar">Real → Dólar</option>
+          </select>
+          <h2>Insira o valor a ser convertido:</h2>
+          <input
+            id="valor"
+            type="number"
+            min="1"
+            max="9999"
+            required
+            step="0.01"
+          />
+          <button id="envio" onclick="enviar()">Converter</button>
+          <h2>A conversão irá aparecer ao lado &rarr;</h2>
+        </section>
+
+        <section id="divisaDois">
+          <h2 id="tituloDireito">Cotação usada</h2>
+          <p id="textoAviso">
+            Para este cálculo, estamos usando a cotação fixa de 1 USD = 5,42 BRL
+            e 1 BRL = 0,18 USD.<br /><br />
+            Avisos: a cotação pode mudar conforme o mercado real. <br><br>A conversão pode não ser exata, por conta da forma que o JavaScript faz cálculos.
+          </p>
+
+          <div id="resultadosConv">
+            <h3 id="conv"></h3>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <footer>
+      <div id="Fundo"></div>
+      <div id="redes">
+        <h2>Visite as redes do criador:</h2>
+        <div id="logos">
+          <a href="https://www.linkedin.com/in/reginaldo-ferreira-junior" target="_blank"
+            ><img src="../imagens/Logo linkedin.png" alt="Logo Linkedin"
+          /></a>
+          <a href="https://github.com/Reginaldoferreirajr" target="_blank"><img src="../imagens/Logo github.png" alt="Logo Github" /></a>
+        </div>
+      </div>
+      <p>&copy; 2025 Utilidades Diversas.com Todos os direitos reservados.</p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Utilidades Diversas.com - IMC</title>
+    <script src="../script/imc.js" type="text/javascript" defer></script>
+    <link rel="stylesheet" href="../css/Style.css" type="text/css" />
+    <link rel="stylesheet" href="../css/imc.css" type="text/css" />
+  </head>
+  <body>
+    <header>
+      <div id="logo-a">
+        <h1>Utilidades Diversas.com</h1>
+      </div>
+      <nav class="nav-link">
+        <ul>
+          <li><a href="../index.html">Tabuada</a></li>
+          <li><a href="../Paginas/Imc.html">IMC</a></li>
+          <li><a href="../Paginas/Fatorial.html">Fatorial</a></li>
+          <li>
+            <a href="../Paginas/Conversao_moedas.html">Conversão de moedas</a>
+          </li>
+          <li><a href="../Paginas/Area_perimetro.html">Área e perímetro</a></li>
+          <li><a href="../Paginas/Aulas.html">Aulas</a></li>
+
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="conteudo">
+        <section id="divisaUm">
+          <h1>IMC</h1>
+          <h2>Insira o seu peso(Kg):</h2>
+          <input
+            id="peso"
+            type="number"
+            min="1"
+            max="999999"
+            oninput="limitar(this, 6)"
+            placeholder="Peso em Kg. Ex: 60,5"
+            required
+          />
+          <h2>Insira a sua altura (m):</h2>
+          <input
+            id="altura"
+            type="number"
+            min="1"
+            max="9999"
+            oninput="limitar(this, 4)"
+            placeholder="Altura em metros. Ex: 1,75"
+            required
+            step="0.01"
+          />
+          <button id="envio" onclick="enviar()">Enviar</button>
+          <h2>O seu IMC irá aparecer ao lado &rarr;</h2>
+        </section>
+        <section id="divisaDois">
+          <h2 id="tituloDireito">Tabela de classificação de IMC</h2>
+          <table id="tabelaImc">
+            <tr>
+              <th scope="col">IMC</th>
+              <th scope="col">Classificação</th>
+            </tr>
+            <tr>
+              <td>Menor que 17</td>
+              <td>Muito abaixo do peso</td>
+            </tr>
+            <tr>
+              <td>17 a 18,4</td>
+              <td>Abaixo do peso</td>
+            </tr>
+            <tr>
+              <td>18,5 a 24,9</td>
+              <td>Peso normal</td>
+            </tr>
+            <tr>
+              <td>25 a 29,9</td>
+              <td>Acima do peso</td>
+            </tr>
+            <tr>
+              <td>30 a 34,9</td>
+              <td>Obesidade grau 1</td>
+            </tr>
+            <tr>
+              <td>35 a 40</td>
+              <td>Obesidade grau 2</td>
+            </tr>
+            <tr>
+              <td>Maior que 40</td>
+              <td>Obesidade grau 3</td>
+            </tr>
+          </table>
+
+          <div id="resultadosImc">
+            <h1 id="resultadoImc"></h1>
+            <h3 id="classificacaoImc"></h3>
+            <p>
+              *Essa informação não substitui o diagnóstico de um especialista.
+            </p>
+          </div>
+        </section>
+      </section>
+    </main>
+
+       <footer>
+      <div id="Fundo"></div>
+      <div id="redes">
+        <h2>Visite as redes do criador:</h2>
+        <div id="logos">
+          <a href="https://www.linkedin.com/in/reginaldo-ferreira-junior" target="_blank"
+            ><img src="../imagens/Logo linkedin.png" alt="Logo Linkedin"
+          /></a>
+          <a href="https://github.com/Reginaldoferreirajr" target="_blank"><img src="../imagens/Logo github.png" alt="Logo Github" /></a>
+        </div>
+      </div>
+      <p>&copy; 2025 Utilidades Diversas.com Todos os direitos reservados.</p>
+    </footer>
+  </body>
+</html>

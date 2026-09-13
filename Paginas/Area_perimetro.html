@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Utilidades Diversas.com - Area_perimetro</title>
+    <script
+      src="../script/Area_perimetro.js"
+      type="text/javascript"
+      defer
+    ></script>
+
+    <link rel="stylesheet" href="../css/Style.css" type="text/css" />
+    <link rel="stylesheet" href="../css/Area_perimetro.css" type="text/css" />
+  </head>
+  <body>
+    <header>
+      <div id="logo-a">
+        <h1>Utilidades Diversas.com</h1>
+      </div>
+      <nav class="nav-link">
+        <ul>
+          <li><a href="../index.html">Tabuada</a></li>
+          <li><a href="../Paginas/Imc.html">IMC</a></li>
+          <li><a href="../Paginas/Fatorial.html">Fatorial</a></li>
+          <li>
+            <a href="../Paginas/Conversao_moedas.html">Conversão de moedas</a>
+          </li>
+          <li><a href="../Paginas/Area_perimetro.html">Área e perímetro</a></li>
+          <li><a href="../Paginas/Aulas.html">Aulas</a></li>
+
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="conteudo">
+        <section id="divisaUm">
+          <h1>Área e perímetro</h1>
+          <h2>Insira a altura (m):</h2>
+          <input
+            id="altura"
+            type="number"
+            min="1"
+            max="999999"
+            oninput="limitar(this, 6)"
+            placeholder="Altura em metros. Ex: 1,80 - 0,45"
+            required
+            step="0.01"
+          />
+          <h2>Insira a largura (m):</h2>
+          <input
+            id="largura"
+            type="number"
+            min="1"
+            max="999999"
+            oninput="limitar(this, 6)"
+            placeholder="Largura em metros. Ex: 1,75 - 0,50"
+            required
+            step="0.01"
+          />
+          <button id="envio" onclick="enviar()">Enviar</button>
+          <h2>A área e o perímetro aparecerão ao lado &rarr;</h2>
+        </section>
+
+        <section id="divisaDois">
+          <h2 id="tituloDireito">Formas suportadas</h2>
+          <p id="textoAviso">
+            É possível calcular a área e o perímetro de retângulos e quadrados.
+          </p>
+
+          <div id="resultadosAr">
+            <h3 id="areaR"></h3>
+          </div>
+
+        </section>
+
+      </section>
+    </main>
+
+    <footer>
+      <div id="Fundo"></div>
+      <div id="redes">
+        <h2>Visite as redes do criador:</h2>
+        <div id="logos">
+          <a href="https://www.linkedin.com/in/reginaldo-ferreira-junior" target="_blank"
+            ><img src="../imagens/Logo linkedin.png" alt="Logo Linkedin"
+          /></a>
+          <a href="https://github.com/Reginaldoferreirajr" target="_blank"><img src="../imagens/Logo github.png" alt="Logo Github" /></a>
+        </div>
+      </div>
+      <p>&copy; 2025 Utilidades Diversas.com Todos os direitos reservados.</p>
+    </footer>
+  </body>
+</html>

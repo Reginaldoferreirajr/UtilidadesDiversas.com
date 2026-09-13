@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Utilidades Diversas.com - Tabuada</title>
+    <script src="script/script.js" type="text/javascript" defer></script>
+    <link rel="stylesheet" href="css/Style.css" type="text/css" />
+    <link rel="stylesheet" href="css/Tabuada.css" type="text/css" />
+  </head>
+  <body>
+    <header>
+      <div id="logo-a">
+        <h1>Utilidades Diversas.com</h1>
+      </div>
+      <nav class="nav-link">
+        <ul>
+          <li><a href="index.html">Tabuada</a></li>
+          <li><a href="Paginas/Imc.html">IMC</a></li>
+          <li><a href="Paginas/Fatorial.html">Fatorial</a></li>
+          <li>
+            <a href="Paginas/Conversao_moedas.html">Conversão de moedas</a>
+          </li>
+          <li><a href="Paginas/Area_perimetro.html">Área e perímetro</a></li>
+          <li><a href="Paginas/Aulas.html">Aulas</a></li>
+
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="conteudo">
+        <section id="divisaUm">
+          <h1>Tabuada</h1>
+          <h2>Insira o número que deseja ver a tabuada:</h2>
+          <!-- <input type="number" min="1" id="numeroTabuada" /> -->
+          <div class="number-input">
+            <button
+              class="btn"
+              onclick="this.parentNode.querySelector('input[type=number]').stepDown()"
+            >
+              -
+            </button>
+            <input
+              type="number"
+              min="1"
+              max="999999"
+              oninput="limitar(this, 6)"
+              placeholder="Insira um número de até 6 dígitos"
+            />
+            <button
+              class="btn"
+              onclick="this.parentNode.querySelector('input[type=number]').stepUp()"
+            >
+              +
+            </button>
+          </div>
+          <button id="envio" onclick="enviar()">Enviar</button>
+          <h2>A tabuada do número escolhido irá aparecer ao lado &rarr;</h2>
+        </section>
+        <section id="divisaDois">
+          <table>
+            <tr>
+              <td><span class="numero"></span> x 1</td>
+              <td>=</td>
+              <td class="resultado"></td>
+            </tr>
+            <tr>
+              <td><span class="numero"></span> x 2</td>
+              <td>=</td>
+              <td class="resultado"></td>
+            </tr>
+            <tr>
+              <td><span class="numero"></span> x 3</td>
+              <td>=</td>
+              <td class="resultado"></td>
+            </tr>
+            <tr>
+              <td><span class="numero"></span> x 4</td>
+              <td>=</td>
+              <td class="resultado"></td>
+            </tr>
+            <tr>
+              <td><span class="numero"></span> x 5</td>
+              <td>=</td>
+              <td class="resultado"></td>
+            </tr>
+            <tr>
+              <td><span class="numero"></span> x 6</td>
+              <td>=</td>
+              <td class="resultado"></td>
+            </tr>
+            <tr>
+              <td><span class="numero"></span> x 7</td>
+              <td>=</td>
+              <td class="resultado"></td>
+            </tr>
+            <tr>
+              <td><span class="numero"></span> x 8</td>
+              <td>=</td>
+              <td class="resultado"></td>
+            </tr>
+            <tr>
+              <td><span class="numero"></span> x 9</td>
+              <td>=</td>
+              <td class="resultado"></td>
+            </tr>
+            <tr>
+              <td><span class="numero"></span> x 10</td>
+              <td>=</td>
+              <td class="resultado"></td>
+            </tr>
+          </table>
+        </section>
+      </section>
+    </main>
+    <footer>
+      <div id="Fundo"></div>
+      <div id="redes">
+        <h2>Visite as redes do criador:</h2>
+        <div id="logos">
+          <a href="https://www.linkedin.com/in/reginaldo-ferreira-junior" target="_blank"
+            ><img src="imagens/Logo linkedin.png" alt="Logo Linkedin"
+          /></a>
+          <a href="https://github.com/Reginaldoferreirajr" target="_blank"><img src="imagens/Logo github.png" alt="Logo Github" /></a>
+        </div>
+      </div>
+      <p>&copy; 2025 Utilidades Diversas.com Todos os direitos reservados.</p>
+    </footer>
+  </body>
+</html>
